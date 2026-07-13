@@ -1,0 +1,67 @@
+movieId,title,genres,type
+1,The Shawshank Redemption,Drama,Movie
+2,The Godfather,Crime|Drama,Movie
+3,The Dark Knight,Action|Crime|Drama,Movie
+4,Pulp Fiction,Crime|Drama,Movie
+5,Forrest Gump,Drama|Romance,Movie
+6,Inception,Action|Sci-Fi|Thriller,Movie
+7,The Matrix,Action|Sci-Fi,Movie
+8,Interstellar,Adventure|Drama|Sci-Fi,Movie
+9,Fight Club,Drama|Thriller,Movie
+10,Goodfellas,Crime|Drama,Movie
+11,The Lord of the Rings: The Fellowship of the Ring,Adventure|Fantasy,Movie
+12,Se7en,Crime|Thriller,Movie
+13,The Silence of the Lambs,Crime|Thriller,Movie
+14,Saving Private Ryan,Drama|War,Movie
+15,The Green Mile,Crime|Drama|Fantasy,Movie
+16,Gladiator,Action|Adventure|Drama,Movie
+17,The Prestige,Drama|Mystery|Sci-Fi,Movie
+18,The Departed,Crime|Drama|Thriller,Movie
+19,Whiplash,Drama|Music,Movie
+20,The Lion King,Animation|Adventure|Drama,Movie
+21,Toy Story,Animation|Adventure|Comedy,Movie
+22,Finding Nemo,Animation|Adventure|Comedy,Movie
+23,Up,Animation|Adventure|Comedy,Movie
+24,Coco,Animation|Adventure|Family,Movie
+25,Shrek,Animation|Adventure|Comedy,Movie
+26,Avengers: Endgame,Action|Adventure|Sci-Fi,Movie
+27,Iron Man,Action|Adventure|Sci-Fi,Movie
+28,Guardians of the Galaxy,Action|Adventure|Comedy,Movie
+29,Spider-Man: Into the Spider-Verse,Animation|Action|Adventure,Movie
+30,Black Panther,Action|Adventure|Sci-Fi,Movie
+31,Titanic,Drama|Romance,Movie
+32,The Notebook,Drama|Romance,Movie
+33,La La Land,Comedy|Drama|Music,Movie
+34,Pretty Woman,Comedy|Romance,Movie
+35,500 Days of Summer,Comedy|Drama|Romance,Movie
+36,Get Out,Horror|Mystery|Thriller,Movie
+37,A Quiet Place,Horror|Sci-Fi|Thriller,Movie
+38,The Conjuring,Horror|Mystery|Thriller,Movie
+39,It,Horror|Fantasy,Movie
+40,Hereditary,Horror|Mystery|Drama,Movie
+41,3 Idiots,Comedy|Drama,Movie
+42,Dangal,Action|Biography|Drama,Movie
+43,PK,Comedy|Drama|Sci-Fi,Movie
+44,Zindagi Na Milegi Dobara,Comedy|Drama,Movie
+45,Queen,Comedy|Drama,Movie
+46,Dilwale Dulhania Le Jayenge,Drama|Romance,Movie
+47,Andhadhun,Crime|Thriller|Comedy,Movie
+48,Baahubali: The Beginning,Action|Drama|Fantasy,Movie
+49,Taare Zameen Par,Drama|Family,Movie
+50,Lagaan,Adventure|Drama|Sport,Movie
+51,Game of Thrones,Action|Adventure|Drama|Fantasy,Series
+52,Breaking Bad,Crime|Drama|Thriller,Series
+53,The Boys,Action|Comedy|Sci-Fi,Series
+54,Mirzapur,Action|Crime|Drama,Series
+55,Stranger Things,Drama|Fantasy|Horror|Sci-Fi,Series
+56,Money Heist,Action|Crime|Drama,Series
+57,The Office,Comedy,Series
+58,Friends,Comedy|Romance,Series
+59,Peaky Blinders,Crime|Drama,Series
+60,Dark,Drama|Mystery|Sci-Fi,Series
+61,Sacred Games,Action|Crime|Drama,Series
+62,The Crown,Drama|History,Series
+63,Narcos,Biography|Crime|Drama,Series
+64,Better Call Saul,Crime|Drama,Series
+65,Chernobyl,Drama|History|Thriller,Series
+66,The Mandalorian,Action|Adventure|Sci-Fi,Series
